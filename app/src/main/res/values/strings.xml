@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StageSync</string>
+    <string name="app_tagline">Premium Concert Management</string>
+    <string name="designer_credit">Designed &amp; Developed by Ramadas Bhat · 8050430188</string>
+    <string name="upcoming_widget_desc">See your next upcoming concerts</string>
+    <string name="calendar_widget_desc">Monthly view of scheduled concerts</string>
+</resources>
